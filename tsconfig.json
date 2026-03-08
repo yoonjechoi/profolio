@@ -1,0 +1,10 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {},
+  "files": [],
+  "references": [
+    { "path": "./packages/lib/lib-example" },
+    { "path": "./packages/app/app-example" },
+    { "path": "./packages/lib/lib-oauth" }
+  ]
+}
